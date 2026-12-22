@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout — GoldenYears Care</title><meta name="description" content="Complete your GoldenYears family plan payment by bKash, Nagad or card.">
+<link rel="stylesheet" href="style.css"></head><body data-page="checkout">
+<header><div class="nav"><a class="logo" href="index.html">🌿 Golden<span>Years</span> Care</a>
+<nav><a href="index.html" data-p="home">Home</a><a href="homes.html" data-p="homes">Our Homes</a><a href="care.html" data-p="care">Care & Costs</a><a href="activities.html" data-p="activities">Activities</a><a href="pricing.html" data-p="pricing">Family Plans</a><a href="about.html" data-p="about">About</a></nav><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<a class="btn small gold" href="tour.html">Book a tour</a>
+<a class="btn small" id="userBtn" href="login.html">Log in</a><button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap"><section><div class="grid2" style="align-items:start;max-width:980px;margin:0 auto">
+<div class="card"><div class="pad"><h2>Order summary</h2><div id="sum"></div>
+<div class="field" style="margin-top:16px"><label for="promo">Promo code</label>
+<div style="display:flex;gap:10px"><input id="promo" placeholder="GOLDEN10"><button class="btn small" id="promoBtn" type="button">Apply</button></div></div>
+</div></div>
+<div class="card"><div class="pad" id="payWrap"><h2>Payment</h2>
+<form id="payForm" novalidate>
+<label class="check"><input type="radio" name="pay" value="bkash" checked> bKash</label>
+<label class="check"><input type="radio" name="pay" value="nagad"> Nagad</label>
+<label class="check"><input type="radio" name="pay" value="card"> Debit / credit card</label>
+<div class="paybox" id="pay-bkash" style="margin-top:14px"><div class="field"><label for="num-bkash">bKash number</label><input id="num-bkash" inputmode="tel" placeholder="01XXXXXXXXX"></div></div>
+<div class="paybox" id="pay-nagad" style="margin-top:14px;display:none"><div class="field"><label for="num-nagad">Nagad number</label><input id="num-nagad" inputmode="tel" placeholder="01XXXXXXXXX"></div></div>
+<div class="paybox" id="pay-card" style="margin-top:14px;display:none">
+<div class="field"><label for="cardNum">Card number</label><input id="cardNum" inputmode="numeric" placeholder="1234 5678 9012 3456" maxlength="19"></div>
+<div style="display:flex;gap:12px"><div class="field"><label for="cardExp">Expiry MM/YY</label><input id="cardExp" placeholder="12/28" maxlength="5"></div>
+<div class="field"><label for="cardCvc">CVC</label><input id="cardCvc" inputmode="numeric" placeholder="123" maxlength="3"></div></div></div>
+<p class="err" id="pErr"></p>
+<button class="btn gold" type="submit" style="width:100%">Pay and activate</button>
+<p class="muted">Cancel anytime from your dashboard. No charge for the free Family Portal plan.</p>
+</form></div></div></div></section></div></main>
+<footer><div class="wrap"><div class="foot">
+<div><p class="logo">🌿 Golden<span>Years</span> Care</p><p class="muted">Warm, dignified elderly care homes across Bangladesh since 2016. Nine homes, one promise: your parents are family here.</p>
+<p>📞 <a href="tel:+8801700000000" style="display:inline">01700-000000</a> (24 hours)<br>✉️ <a href="mailto:hello@goldenyears.example" style="display:inline">hello@goldenyears.example</a></p></div>
+<div><h3>Care</h3><a href="care.html#independent">Independent Living</a><a href="care.html#assisted">Assisted Living</a><a href="care.html#memory">Memory Care</a><a href="care.html#respite">Respite & Recovery</a></div>
+<div><h3>Families</h3><a href="homes.html">Our homes</a><a href="tour.html">Book a tour</a><a href="pricing.html">Family plans</a><a href="dashboard.html">Family dashboard</a></div>
+<div><h3>Company</h3><a href="about.html">About us</a><a href="activities.html">Activities</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+</div><p class="muted" style="margin-top:26px">© 2026 GoldenYears Care Ltd. · Head office: House 12, Road 27, Dhanmondi, Dhaka 1209 · Care decisions always follow your parent's doctor's advice.</p></div></footer>
+<script src="app.js"></script></body></html>
